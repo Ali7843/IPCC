@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nursing Staff Learning Module: Infection Prevention and Control</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Nursing Staff Learning Module</h1>
+        <p>Infection Prevention and Control</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#module1">Module 1: IPC Program</a></li>
+            <li><a href="#module2">Module 2: Bloodborne Pathogens</a></li>
+            <li><a href="#module3">Module 3: Biohazardous Waste</a></li>
+            <li><a href="#badges">My Badges</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="introduction">
+            <h2>Introduction</h2>
+            <p>This learning module provides essential information for nursing staff on infection prevention and control, based on the policies and procedures of Sultan Bin Abdulaziz Humanitarian City (The City) and Sultan City Medical Center (SCMC). By completing this module, you will gain a comprehensive understanding of the key principles and practices required to maintain a safe environment for both patients and staff.</p>
+        </section>
+
+        <section id="module1" class="module">
+            <h2>Module 1: Infection Prevention and Control Program</h2>
+            <h3>Learning Objectives:</h3>
+            <ul>
+                <li>Understand the purpose and scope of the Infection Prevention and Control (IPC) program.</li>
+                <li>Identify the clinical and support areas covered by the IPC program.</li>
+                <li>Describe the process for IPC evaluations and reporting.</li>
+                <li>Recognize the responsibilities of staff in maintaining IPC standards.</li>
+            </ul>
+            <h3>Content:</h3>
+            <ul>
+                <li>Overview of the IPC program.</li>
+                <li>Monthly assessments by the Infection Preventionist.</li>
+                <li>Random visits by the EOC Surveillance Team.</li>
+                <li>Procedures for reporting and addressing deficiencies.</li>
+            </ul>
+            <button onclick="startQuiz(1)">Start Quiz for Module 1</button>
+            <div id="quiz1" class="quiz-container" style="display:none;">
+                <!-- Quiz questions will be inserted here by JavaScript -->
+            </div>
+            <div id="badge1" class="badge-display" style="display:none;">
+                <h3>Badge Earned: Infection Control Expert!</h3>
+                <img src="badge_ipc.png" alt="Infection Control Expert Badge">
+            </div>
+        </section>
+
+        <section id="module2" class="module">
+            <h2>Module 2: Bloodborne Pathogens Exposure Control Plan</h2>
+            <h3>Learning Objectives:</h3>
+            <ul>
+                <li>Define bloodborne pathogens and occupational exposure.</li>
+                <li>Understand and apply Standard Precautions.</li>
+                <li>Describe the immediate actions to be taken following an exposure incident.</li>
+                <li>Identify engineering and work practice controls to minimize exposure.</li>
+                <li>Understand the use of Personal Protective Equipment (PPE).</li>
+            </ul>
+            <h3>Content:</h3>
+            <ul>
+                <li>OSHA regulations and compliance.</li>
+                <li>Reporting procedures for exposure incidents.</li>
+                <li>First aid and post-exposure follow-up.</li>
+                <li>Hand hygiene, sharps safety, and other preventive measures.</li>
+                <li>Proper use and disposal of PPE.</li>
+            </ul>
+            <button onclick="startQuiz(2)">Start Quiz for Module 2</button>
+            <div id="quiz2" class="quiz-container" style="display:none;">
+                <!-- Quiz questions will be inserted here by JavaScript -->
+            </div>
+            <div id="badge2" class="badge-display" style="display:none;">
+                <h3>Badge Earned: Bloodborne Pathogen Safety!</h3>
+                <img src="badge_bbp.png" alt="Bloodborne Pathogen Safety Badge">
+            </div>
+        </section>
+
+        <section id="module3" class="module">
+            <h2>Module 3: Biohazardous Waste Management</h2>
+            <h3>Learning Objectives:</h3>
+            <ul>
+                <li>Define and categorize infectious waste.</li>
+                <li>Understand the procedures for handling, segregating, and disposing of different types of medical waste.</li>
+                <li>Identify the correct containers and labeling for biohazardous waste.</li>
+                <li>Describe the procedures for storage and transportation of medical waste.</li>
+            </ul>
+            <h3>Content:</h3>
+            <ul>
+                <li>Types of infectious waste (blood, pathology, sharps, etc.).</li>
+                <li>Color-coding and labeling of waste containers.</li>
+                <li>Procedures for handling sharps and other contaminated items.</li>
+                <li>Waste collection, transportation, and storage protocols.</li>
+            </ul>
+            <button onclick="startQuiz(3)">Start Quiz for Module 3</button>
+            <div id="quiz3" class="quiz-container" style="display:none;">
+                <!-- Quiz questions will be inserted here by JavaScript -->
+            </div>
+            <div id="badge3" class="badge-display" style="display:none;">
+                <h3>Badge Earned: Biohazard Waste Management!</h3>
+                <img src="badge_bwm.png" alt="Biohazard Waste Management Badge">
+            </div>
+        </section>
+
+        <section id="badges">
+            <h2>My Badges</h2>
+            <p>Complete each module's quiz to earn your badges!</p>
+            <div class="badge-collection">
+                <div id="badge_collection_1" class="badge-item">
+                    <img src="badge_ipc_locked.png" alt="Infection Control Expert (Locked)">
+                    <p>Infection Control Expert</p>
+                </div>
+                <div id="badge_collection_2" class="badge-item">
+                    <img src="badge_bbp_locked.png" alt="Bloodborne Pathogen Safety (Locked)">
+                    <p>Bloodborne Pathogen Safety</p>
+                </div>
+                <div id="badge_collection_3" class="badge-item">
+                    <img src="badge_bwm_locked.png" alt="Biohazard Waste Management (Locked)">
+                    <p>Biohazard Waste Management</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 Sultan Bin Abdulaziz Humanitarian City. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
